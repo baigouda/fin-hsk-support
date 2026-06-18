@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opi Kiinaa Helposti &#8212; Opi kiinaa pikselilemmikkisi kanssa</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.7; }
+        .hero { text-align: center; padding: 80px 20px 60px; background: linear-gradient(180deg, #1a1200 0%, #0a0a0a 100%); }
+        .hero h1 { font-size: 2.5em; color: #fff; margin-bottom: 12px; }
+        .hero .subtitle { font-size: 1.2em; color: #ff9800; margin-bottom: 24px; }
+        .hero .desc { font-size: 1em; color: #999; max-width: 500px; margin: 0 auto 32px; }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+        .features { padding: 60px 20px; }
+        .feature-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 720px; margin: 0 auto; }
+        @media (min-width: 600px) { .feature-grid { grid-template-columns: 1fr 1fr; } }
+        .feature { background: #1a1a1a; border-radius: 16px; padding: 24px; border: 1px solid #333; }
+        .feature .icon { font-size: 2em; margin-bottom: 12px; }
+        .feature h3 { color: #fff; font-size: 1.1em; margin-bottom: 8px; }
+        .feature p { color: #999; font-size: 0.95em; }
+        .section-title { text-align: center; font-size: 1.6em; color: #fff; margin-bottom: 32px; }
+        .levels { padding: 60px 20px; background: #111; }
+        .level-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 720px; margin: 0 auto; }
+        @media (min-width: 600px) { .level-grid { grid-template-columns: 1fr 1fr 1fr 1fr; } }
+        .level-card { background: #1a1a1a; border-radius: 12px; padding: 20px; text-align: center; border: 1px solid #333; }
+        .level-card .num { font-size: 1.8em; font-weight: bold; color: #ff9800; }
+        .level-card .label { color: #bbb; font-size: 0.9em; margin-top: 4px; }
+        .cta { text-align: center; padding: 60px 20px; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #ff9800, #ffb74d); color: #000; font-size: 1.1em; font-weight: bold; padding: 16px 40px; border-radius: 14px; text-decoration: none; }
+        .cta-button:hover { opacity: 0.9; }
+        .footer { text-align: center; padding: 40px 20px; border-top: 1px solid #222; }
+        .footer a { color: #ff9800; text-decoration: none; margin: 0 12px; font-size: 0.95em; }
+        .footer a:hover { text-decoration: underline; }
+        .footer .copy { color: #666; font-size: 0.85em; margin-top: 16px; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Opi Kiinaa Helposti</h1>
+        <p class="subtitle">Opi kiinaa pikselilemmikkisi kanssa</p>
+        <p class="desc">Kiinan kielen flashcard-sovellus yhdistettyn&#228; virtuaalilemmikkiin. Pyyhk&#228;ise vasemmalle sy&#246;tt&#228;&#228;ksesi sanoja, kehit&#228; lemmikkisi 12 vaiheen l&#228;pi ja ker&#228;&#228; merkkej&#228; kiinan opiskelumatkallasi.</p>
+    </div>
+
+    <div class="features">
+        <h2 class="section-title">Keskeiset ominaisuudet</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <div class="icon">&#x1F4DA;</div>
+                <h3>3 583 sanaa</h3>
+                <p>Alkeista edistyneeseen, kattaa kaikki tasot pinyin-&#228;&#228;nt&#228;misell&#228;, &#228;&#228;nes&#228;vyill&#228; ja esimerkeill&#228;.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F43E;</div>
+                <h3>Pikselisananielija</h3>
+                <p>68 lemmikkilajia 20 v&#228;rill&#228;. Pyyhk&#228;ise vasemmalle sy&#246;tt&#228;&#228;ksesi sanoja, katso lemmikkisi kehittyv&#228;n 12 vaiheen l&#228;pi.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F95A;</div>
+                <h3>Munien hautomisj&#228;rjestelm&#228;</h3>
+                <p>Sy&#246;t&#228; tarpeeksi sanoja muniaksesi munan. Ota Maraton k&#228;ytt&#246;&#246;n hautoaksesi sen. Jokainen kuoriutuminen kehitt&#228;&#228; lemmikkisi ja avaa uuden merkin.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F3C5;</div>
+                <h3>12 ker&#228;tt&#228;v&#228;&#228; merkki&#228;</h3>
+                <p>Jokainen merkki edustaa klaania omalla tarinallaan. Ker&#228;&#228; kaikki 12 takoaksesi kosmisen merkin.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F4F1;</div>
+                <h3>Kotin&#228;yt&#246;n widget</h3>
+                <p>Opitut sanat n&#228;kyv&#228;t widgetiss&#228; koko p&#228;iv&#228;n. Tukee kotin&#228;ytt&#246;&#228;, lukitusn&#228;ytt&#246;&#228; ja Dynamic Islandia.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x26A1;</div>
+                <h3>Maraton-tila</h3>
+                <p>Ota k&#228;ytt&#246;&#246;n toistaaksesi sanoja 24/7 widgetiss&#228;, samalla edist&#228;en munien hautomista ja lemmikin kehittymist&#228;.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="levels">
+        <h2 class="section-title">Sanastotasot</h2>
+        <div class="level-grid">
+            <div class="level-card">
+                <div class="num">500</div>
+                <div class="label">Alkeet</div>
+            </div>
+            <div class="level-card">
+                <div class="num">598</div>
+                <div class="label">Perustaso</div>
+            </div>
+            <div class="level-card">
+                <div class="num">842</div>
+                <div class="label">Keskitaso</div>
+            </div>
+            <div class="level-card">
+                <div class="num">1 643</div>
+                <div class="label">Edistynyt</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta">
+        <h2 class="section-title">Valmis aloittamaan kiinan opiskelumatkan?</h2>
+        <p style="color: #999; margin-bottom: 24px;">Lataa ilmaiseksi App Storesta. T&#228;ysin ilmainen k&#228;ytt&#228;&#228;, ei mainoksia.</p>
+    </div>
+
+    <div class="footer">
+        <a href="privacy.html">Tietosuojak&#228;yt&#228;nt&#246;</a>
+        <a href="support.html">Tuki</a>
+        <a href="mailto:chinesewordsapp@outlook.com">Ota yhteytt&#228;</a>
+        <p class="copy">&copy; 2026 Opi Kiinaa Helposti. Kaikki oikeudet pid&#228;tet&#228;&#228;n.</p>
+    </div>
+</body>
+</html>
